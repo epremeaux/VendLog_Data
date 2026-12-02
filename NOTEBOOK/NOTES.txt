@@ -104,6 +104,9 @@ B0	:	3		:	10110000
 D8	:	7		:	11011000
 80	:	8		:	10000000
 90	:	9		:	10010000
+
+C6    : C   : 11000110
+
 				bit 1  ->  8
 Its HEX to 7 segment mapping (inverted!  0 = ON, 1 = OFF)
 first bit always 1 = OFF, no segment anyway (usually the period)

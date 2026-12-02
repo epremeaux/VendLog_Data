@@ -1,0 +1,34 @@
+hex : decimal	:	bin
+C0	:	0		:	11000000
+F9	:	1		:	11111001
+A4	:	2		:	10100100
+B0	:	3		:	10110000
+99	:	4		:	10011001
+92	:	5		:	10010010
+82	:	6		:	10000010
+D8	:	7		:	11011000
+80	:	8		:	10000000
+90	:	9		:	10010000
+
+C6  :   C       :   11000110
+86  :   E       :   10000110
+CE  :   T       :   11001110    (this actually looks like a backwards 7)
+
+
+
+
+				bit 1  ->  8
+Its HEX to 7 segment mapping (inverted!  0 = ON, 1 = OFF)
+first bit always 1 = OFF, no segment anyway (usually the period)
+
+      8
+    -----
+   |     |
+ 3 |     | 7
+   |  2  |
+    -----
+   |     |
+ 4 |     | 6
+   |  5  |
+    -----  
+
