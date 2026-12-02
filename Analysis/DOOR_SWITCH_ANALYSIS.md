@@ -10,6 +10,99 @@ Follow-up analysis is ongoing. The earlier conclusion that detection was confirm
 
 ---
 
+## JVMA and Cheerio Retest
+
+### Summary
+
+The original Blue `08:30` candidate correlates with the four annotated cycles in [the earlier Blue capture](../Ebina%20Blue/%233%20door%20switch%20raw%20logs.txt), but it is **not a proven general door-switch detector**. In [the new Blue capture](../Ebina%20Blue/blue%20jvma%20door%20switch%20press%20release.txt) it usually tracks the annotations, with a notable extra reversal before the fourth press annotation. In [the Cheerio capture](../Cheerio%20Sanden/door%20switch%20log.txt), the same message family stays unchanged throughout all six press/release cycles. Thus the original analysis was too broad for Cheerio; the Blue exception and untimestamped annotations also limit confidence in its mapping.
+
+The user subsequently identified the Blue code error: the detection function was not called. A machine test is still pending, so successful Blue detection is not yet confirmed. This does not establish a Cheerio mapping.
+
+### Comparison method
+
+Each file was scanned in log order for the physical-action text annotations and complete `--- B` frames from `08:00` to `08:30` with control `0E`, length `07`, and seven payload bytes beginning `03`. `SS` below is the varying second payload byte; the candidate state byte is the **third** byte, index 2 if the payload is zero-indexed. Length and address fields are not payload bytes. The event labels are text typed into the log and lack timestamps; a surrounding pair of packet timestamps only brackets where the annotation appears in the stream. `Bad Command` / `Failed` follows those annotations and is not itself a switch packet.
+
+### Blue: new six-cycle capture
+
+The candidate format is `03 SS XX 00 00 00 00`, with `XX = 00` usually following a press and `XX = 01` following a release. The table shows the first observed change to the expected value between each annotation and the next annotation, not necessarily the first packet after the annotation.
+
+| Cycle | Annotation | Surrounding packet timestamps | First expected changed frame: timestamp and payload |
+|---|---|---|---|
+| 1 | Press   | `00:03:49:203`–`00:03:49:503` | `00:03:50:463` `03 14 00 00 00 00 00` |
+| 1 | Release | `00:03:56:635`–`00:03:56:702` | `00:03:58:143` `03 11 01 00 00 00 00` |
+| 2 | Press   | `00:04:00:902`–`00:04:01:132` | `00:04:01:403` `03 13 00 00 00 00 00` |
+| 2 | Release | `00:04:06:082`–`00:04:06:302` | `00:04:07:693` `03 17 01 00 00 00 00` |
+| 3 | Press   | `00:04:09:162`–`00:04:09:302` | `00:04:09:802` `03 12 00 00 00 00 00` |
+| 3 | Release | `00:04:13:502`–`00:04:13:802` | `00:04:15:443` `03 16 01 00 00 00 00` |
+| 4 | Press   | `00:04:18:002`–`00:04:18:073` | No new change: `00` already appeared at `00:04:17:513` |
+| 4 | Release | `00:04:22:802`–`00:04:23:102` | `00:04:24:795` `03 16 01 00 00 00 00` |
+| 5 | Press   | `00:04:25:673`–`00:04:25:772` | `00:04:26:512` `03 11 00 00 00 00 00` |
+| 5 | Release | `00:04:30:302`–`00:04:30:602` | `00:04:32:042` `03 14 01 00 00 00 00` |
+| 6 | Press   | `00:04:33:602`–`00:04:33:903` | `00:04:34:213` `03 17 00 00 00 00 00` |
+| 6 | Release | `00:04:38:462`–`00:04:38:682` | `00:04:40:116` `03 14 01 00 00 00 00` |
+
+After the third release marker, `XX` becomes `01` at `00:04:15:443` but returns to `00` at `00:04:17:513`, before the fourth press annotation. The next valid candidate packet, at `00:04:18:073`, still contains `00`. This extra reversal could correspond to a physical action before the typed marker, an unrecorded action, or a status change unrelated to the switch; the capture does not decide which. There are also lost or malformed (`--L`) frames, including a candidate request around `00:04:16:073`, which cannot be decoded reliably.
+
+Some periodic status packets still contain the prior value after an annotation: for example, `03 13 01 ...` at `00:03:50:003` follows the first press marker before the first `00` at `00:03:50:463`. Do not assume the first packet after the text marker or a fixed subsecond timeout reports the new state. In the first Blue recording the same candidate changed after all eight annotations, with similar delayed old-value packets; its correlation was genuine in that limited capture, not a proof of universal behavior.
+
+### Cheerio Sanden: six-cycle capture
+
+All **33 complete matching frames** in this recording have payload `03 SS 25 01 00 07 10`: only `SS` varies. The five bytes after `SS`, including candidate byte `XX = 25`, do not change across any of the twelve annotations. The table gives the first complete matching frame after each annotation and before the next annotation.
+
+The values `12, 14, 16, 12, 14, 12, 14, 15, 11, 13, 15, 17` selected by that table are **`SS`, not the candidate switch byte**. They are not a binary toggle. Looking at every matching frame rather than just the first after each annotation, `SS` increments through `11 12 13 14 15 16 17` and wraps to `11`, at approximately two-second intervals, including before the first press. For example, `00:02:14:909` has `03 16 25 ...`, `00:02:16:919` has `03 17 25 ...`, and `00:02:18:929` has `03 11 25 ...`. This looks sequence-like, though its protocol meaning is unconfirmed. The actual Blue candidate is payload index 2, which stays `25` in Cheerio.
+
+| Cycle | Annotation | Surrounding packet timestamps | First following `08:30` frame: timestamp and payload |
+|---|---|---|---|
+| 1 | Press   | `00:02:19:043`–`00:02:19:343` | `00:02:20:929` `03 12 25 01 00 07 10` |
+| 1 | Release | `00:02:23:843`–`00:02:24:143` | `00:02:24:930` `03 14 25 01 00 07 10` |
+| 2 | Press   | `00:02:27:444`–`00:02:27:743` | `00:02:28:940` `03 16 25 01 00 07 10` |
+| 2 | Release | `00:02:34:644`–`00:02:34:934` | `00:02:34:940` `03 12 25 01 00 07 10` |
+| 3 | Press   | `00:02:38:434`–`00:02:38:485` | `00:02:38:940` `03 14 25 01 00 07 10` |
+| 3 | Release | `00:02:47:936`–`00:02:48:036` | `00:02:48:940` `03 12 25 01 00 07 10` |
+| 4 | Press   | `00:02:51:144`–`00:02:51:444` | `00:02:52:941` `03 14 25 01 00 07 10` |
+| 4 | Release | `00:02:54:444`–`00:02:54:744` | `00:02:54:940` `03 15 25 01 00 07 10` |
+| 5 | Press   | `00:03:00:145`–`00:03:00:444` | `00:03:00:951` `03 11 25 01 00 07 10` |
+| 5 | Release | `00:03:04:444`–`00:03:04:645` | `00:03:04:950` `03 13 25 01 00 07 10` |
+| 6 | Press   | `00:03:07:645`–`00:03:07:935` | `00:03:08:950` `03 15 25 01 00 07 10` |
+| 6 | Release | `00:03:12:145`–`00:03:12:391` | `00:03:12:950` `03 17 25 01 00 07 10` |
+
+Consequently, a decoder requiring `XX` to equal `00` or `01` cannot detect either Cheerio state from these frames. A bit mask is not justified either: `25` remains constant, so none of its bits distinguishes the annotated states here. This does not prove that no other bus packet carries the switch state.
+
+### Cheerio: independent search for other patterns
+
+The user requested an independent search, excluding `08:00 → 08:80`, control `0E`, length `0A`, payload beginning `50`. The search considered other complete, normally logged frames across the whole [Cheerio door-switch capture](../Cheerio%20Sanden/door%20switch%20log.txt), including both directions, rather than assuming the Blue packet format. It used the 12 text annotations to define intervals, and compared candidate traffic with [idle capture 1](../Cheerio%20Sanden/boot%20and%205%20minute%20idle.txt) and [idle capture 2](../Cheerio%20Sanden/boot%20and%205%20minute%20idle%202.txt).
+
+**Release-associated candidate:** `B 08:00 → 09:32`, control `0E`, length `03`, payload `05 14 00` occurs after all six release annotations and before the next press annotation. It does not occur in any of the six press-to-release annotation intervals.
+
+| Cycle | Release marker bracket | Following `05 14 00` | Delay from marker bracket |
+|---|---|---|---|
+| 1 | `00:02:23:843`–`00:02:24:143` | `00:02:24:638` | 0.495–0.795 s |
+| 2 | `00:02:34:644`–`00:02:34:934` | `00:02:35:379` | 0.445–0.735 s |
+| 3 | `00:02:47:936`–`00:02:48:036` | `00:02:48:619` | 0.583–0.683 s |
+| 4 | `00:02:54:444`–`00:02:54:744` | `00:02:55:379` | 0.635–0.935 s |
+| 5 | `00:03:04:444`–`00:03:04:645` | `00:03:05:169` | 0.524–0.725 s |
+| 6 | `00:03:12:145`–`00:03:12:391` | `00:03:13:099` | 0.708–0.954 s |
+
+This is a meaningful correlation: consecutive occurrences during the annotated cycles are 6.760–13.240 seconds apart, not the approximately 20.05-second cadence observed in both idle captures. However, the same payload also occurs before the first press at `00:02:11:984`, and 15 times in each idle capture at approximately 20.05-second intervals. Thus it is **not a unique release event or a proven state value**. It may be a periodic message whose transmission is also prompted by an action, or another correlated effect; the protocol meaning and cause are unknown. The delay range brackets the typed marker, not the actual physical switch movement.
+
+No corresponding press packet was identified. `08:00 → 09:32`, `05 10 00` appears after releases 1 and 4 only, so it is not a six-cycle press indicator. `B 08:00 → 08:30`, `0E 11`, payload beginning `15`, occurs in all six press intervals but also in a release interval and before the first press. Its successive capture intervals alternate roughly 6 and 9 seconds, while the idle logs also contain this family periodically, about every 15.05 seconds. Its occurrence alone is therefore not a validated press indicator.
+
+As an additional limited check, for each non-LED message family with at least 10 observable annotation intervals, individual payload bits were tested using the first frame after each marker and again using frames at least 0.5, 1, and 2 seconds after it. None matched press versus release in 10 or more of the 12 intervals. This does not rule out a sparse event, a different encoding, delayed or missed frames, or other traffic; it only limits simple bit candidates in the captured frames and sampling windows.
+
+**Suggested follow-up:** capture multiple cycles with an independently timestamped physical switch signal, leaving at least 30–40 seconds of idle between actions and holding each state long enough to see the periodic `05 14 00` traffic. Check whether each physical release consistently causes an additional transmission or resets its periodic schedule, and whether a press has a separate message. Do not treat every `05 14 00` as a release in production.
+
+### Keyboard traffic: a useful correlation, not a reliable detector
+
+After every release annotation, the new Blue capture contains `08:00 → 09:32`, `0E 03 05 04 00`; the Cheerio `05 14 00` correlation is analyzed above. Blue's [five-minute boot log](../Ebina%20Blue/%233%205%20minute%20boot.txt) repeats `05 04 00` around every 20 seconds, and the new capture has an additional occurrence at `00:04:17:928` before the fourth press marker. These messages may reflect keyboard activity or a downstream effect; their presence alone cannot establish either switch state or a unique release event.
+
+### Next checks
+
+1. Retest Blue with the detection function called. If it still fails, compare its direction, message type, control, length, payload indexing, exact-value checks, timeout, and treatment of lost frames with these examples.
+2. Record an independent timestamped physical switch signal alongside the bus, with multiple cycles and idle controls, and compare the entire stream for other candidates on Cheerio. Determine whether the early Blue reversal aligns with the physical switch.
+3. Keep Cheerio state unknown until a message is validated for that machine; do not deploy the Blue `00`/`01` mapping as a universal JVMA rule.
+
+---
+
 ## Historical Analysis (Superseded)
 
 The following original findings are retained as notes, **not confirmed results**. The Ebina Red and White logs do show a useful `0E:C0` candidate described in the pseudocode below, but the prior `08:80` state mapping and production-readiness claims are unsupported.
@@ -322,7 +415,7 @@ These six annotated actions per machine align with the candidate values, but the
 
 Source: [#3 door switch raw logs.txt](../Ebina%20Blue/%233%20door%20switch%20raw%20logs.txt). This is a full-stream capture. Annotation timestamps are bracketed by adjacent logged packets; they do not establish the exact physical actuation time.
 
-A strong candidate is `B 08:00 → 08:30`, control `0E`, length `07`, payload `03 SS XX 00 00 00 00`. The third payload byte `XX` changes to `00` after each press annotation and `01` after each release annotation; `SS` also changes and is not the candidate state byte.
+In this capture, a candidate is `B 08:00 → 08:30`, control `0E`, length `07`, payload `03 SS XX 00 00 00 00`. The third payload byte `XX` changes to `00` after each press annotation and `01` after each release annotation; `SS` also changes and is not the candidate state byte. The later retest above shows an exception on Blue and no corresponding changes on Cheerio, so this is not a validated universal detector.
 
 The address `08:30` also appears in Ebina Red and Ebina Food logs; no `08:30` address was found in the available Ebina White text logs. Address presence alone does not establish that the same payload or state mapping applies across machines.
 

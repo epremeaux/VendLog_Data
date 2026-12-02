@@ -1,0 +1,435 @@
+AA:01,8C00
+ST1
+Bad Value
+Failed
+AA:01,6300
+ST1
+00:05:10:594  CLOCK    - VM ROOT  : --------	---  B  08:18 - 08:00   0E  04   D2 0E FE 00
+00:05:10:672  VM ROOT  - VEND     : --------	---  B  08:00 - 08:30   0E  09   03 12 00 00 00 00 04 00 00
+00:05:10:682  VEND     - VM ROOT  : --------	---  B  08:30 - 08:00   0E  06   83 12 49 03 7F 00
+00:05:10:692  CLOCK    - VM ROOT  : TICKTOCK	---  B  08:18 - 08:00   0E  04   D2 0F FE 00
+00:05:10:720  VM ROOT  - VEND     : --------	---  B  08:00 - 08:30   0E  04   05 12 00 83
+00:05:10:730  VM ROOT  - VEND     : --------	---  B  08:00 - 08:30   0E  0E   04 1C 19 00 32 1A 00 32 1B 00 32 1C 00 00
+00:05:10:743  VEND     - VM ROOT  : --------	---  B  08:30 - 08:00   0E  06   83 1C 49 04 7F 00
+00:05:10:780  VM ROOT  - VEND     : --------	---  B  08:00 - 08:30   0E  04   05 1C 00 83
+00:05:10:790  VM ROOT  - VEND     : --------	---  B  08:00 - 08:30   0E  0E   14 4A 1D 00 00 1E 00 00 1F 00 00 20 00 00
+00:05:10:798  CLOCK    - VM ROOT  : --------	---  B  08:18 - 08:00   0E  04   D2 0E FE 00
+00:05:10:803  VEND     - VM ROOT  : --------	---  B  08:30 - 08:00   0E  06   83 4A 49 14 7F 00
+00:05:10:850  VM ROOT  - VEND     : --------	---  B  08:00 - 08:30   0E  04   05 4A 00 83
+00:05:10:860  VM ROOT  - VEND     : --------	---  B  08:00 - 08:30   0E  11   15 53 11 C8 00 12 C8 00 13 C8 00 14 00 00 15 00 00
+00:05:10:875  VEND     - VM ROOT  : --------	---  B  08:30 - 08:00   0E  06   83 53 49 15 7F 00
+00:05:10:892  CLOCK    - VM ROOT  : TICKTOCK	---  B  08:18 - 08:00   0E  04   D2 0F FE 00
+00:05:10:910  VM ROOT  - VEND     : --------	---  B  08:00 - 08:30   0E  04   05 53 00 83
+00:05:10:920  VM ROOT  - VEND     : --------	---  B  08:00 - 08:30   0E  08   16 5C 09 00 14 0B 00 00
+00:05:10:929  VEND     - VM ROOT  : --------	---  B  08:30 - 08:00   0E  06   83 5C 49 16 7F 00
+00:05:10:960  VM ROOT  - VEND     : --------	---  B  08:00 - 08:30   0E  04   05 5C 00 83
+00:05:10:990  FujiDnKB - VM ROOT  : Key unk 	---  B  09:31 - 08:00   0E  06   81 00 00 00 00 00
+00:05:10:995  CLOCK    - VM ROOT  : --------	---  B  08:18 - 08:00   0E  04   D2 0E FE 00
+00:05:11:092  CLOCK    - VM ROOT  : TICKTOCK	---  B  08:18 - 08:00   0E  04   D2 0F FE 00
+00:05:11:194  CLOCK    - VM ROOT  : --------	---  B  08:18 - 08:00   0E  04   D2 0E FE 00
+00:05:11:289  VEND     - VM ROOT  : --------	---  B  08:30 - 08:00   0E  12   81 35 10 00 08 FE FF FF FF FF 00 80 FF FF FF FF BF FF
+00:05:11:298  CLOCK    - VM ROOT  : TICKTOCK	---  B  08:18 - 08:00   0E  04   D2 0F FE 00
+00:05:11:330  VM ROOT  - VEND     : --------	---  B  08:00 - 08:30   0E  04   05 35 00 81
+00:05:11:338  VEND     - VM ROOT  : --------	---  B  08:30 - 08:00   0E  12   94 34 BF FF 6F FF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:11:371  VM ROOT  - VEND     : --------	---  B  08:00 - 08:30   0E  0B   32 8E 09 00 00 00 A5 3C 86 39 60
+00:05:11:389  VM ROOT  - VEND     : --------	---  B  08:00 - 08:30   0E  04   05 34 00 94
+00:05:11:396  VEND     - VM ROOT  : --------	---  B  08:30 - 08:00   0E  06   83 8E 49 32 7F 00
+00:05:11:430  VM ROOT  - VEND     : --------	---  B  08:00 - 08:30   0E  04   05 8E 00 83
+00:05:11:579  VEND     - VM ROOT  : --------	---  B  08:30 - 08:00   0E  0B   B2 5D 09 00 00 00 5A 86 00 00 20
+00:05:11:621  VM ROOT  - VEND     : --------	---  B  08:00 - 08:30   0E  04   05 5D 00 B2
+00:05:11:892  CLOCK    - VM ROOT  : TICKTOCK	---  B  08:18 - 08:00   0E  04   D2 0F FE 00
+00:05:12:492  CLOCK    - VM ROOT  : TICKTOCK	---  B  08:18 - 08:00   0E  04   D2 0F FE 00
+00:05:12:671  VM ROOT  - VEND     : --------	---  B  08:00 - 08:30   0E  0B   32 8F 0A 00 00 00 A5 3C 82 39 64
+00:05:12:682  VEND     - VM ROOT  : --------	---  B  08:30 - 08:00   0E  06   83 8F 49 32 7F 00
+00:05:12:720  VM ROOT  - VEND     : --------	---  B  08:00 - 08:30   0E  04   05 8F 00 83
+00:05:12:879  VEND     - VM ROOT  : --------	---  B  08:30 - 08:00   0E  0B   B2 5E 0A 00 00 00 5A 82 00 00 24
+00:05:12:921  VM ROOT  - VEND     : --------	---  B  08:00 - 08:30   0E  04   05 5E 00 B2
+00:05:13:092  CLOCK    - VM ROOT  : TICKTOCK	---  B  08:18 - 08:00   0E  04   D2 0F FE 00
+00:05:13:123  VM ROOT  - VEND     : --------	---  B  08:00 - 08:30   0E  0B   32 89 0B 00 00 00 A5 C3 00 00 98
+00:05:13:134  VEND     - VM ROOT  : --------	---  B  08:30 - 08:00   0E  06   83 89 49 32 7F 00
+00:05:13:170  VM ROOT  - VEND     : --------	---  B  08:00 - 08:30   0E  04   05 89 00 83
+00:05:13:331  VEND     - VM ROOT  : --------	---  B  08:30 - 08:00   0E  0B   B2 5F 0B 00 00 00 5A 83 00 FF 24
+00:05:13:370  VM ROOT  - VEND     : --------	---  B  08:00 - 08:30   0E  04   05 5F 00 B2
+00:05:13:388  VM ROOT  - -------- : --------	--L  D  08:00 - 08:80   07  FF   FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:13:693  CLOCK    - VM ROOT  : TICKTOCK	---  B  08:18 - 08:00   0E  04   D2 0F FE 00
+00:05:13:971  VM ROOT  - VEND     : --------	---  B  08:00 - 08:30   0E  0B   32 8A 0C 00 00 00 A5 3C 81 39 65
+00:05:13:982  VEND     - VM ROOT  : --------	---  B  08:30 - 08:00   0E  06   83 8A 49 32 7F 00
+00:05:14:020  VM ROOT  - VEND     : --------	---  B  08:00 - 08:30   0E  04   05 8A 00 83
+00:05:14:092  CLOCK    - VM ROOT  : --------	---  B  08:18 - 08:00   0E  04   D2 0E FE 00
+00:05:14:179  VEND     - VM ROOT  : --------	---  B  08:30 - 08:00   0E  0B   B2 60 0C 00 00 00 5A 81 00 00 25
+00:05:14:189  VM ROOT  - -------- : --------	---  D  08:00 - 08:80   0E  11   E3 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+00:05:14:210  VM ROOT  - -------- : --------	---  B  08:00 - 08:99   0E  11   C0 BF BF BF BF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:14:229  VM ROOT  - VEND     : --------	---  B  08:00 - 08:30   0E  04   05 60 00 B2
+00:05:14:240  VM ROOT  - -------- : --------	---  B  08:00 - 08:9A   0E  11   C0 BF BF BF BF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:14:260  VM ROOT  - -------- : --------	---  B  08:00 - 08:9B   0E  11   C0 BF BF BF BF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:14:280  VM ROOT  - -------- : --------	---  B  08:00 - 08:9C   0E  11   C0 BF BF BF BF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:14:300  VM ROOT  - -------- : --------	---  B  08:00 - 08:9D   0E  11   C0 BF BF BF BF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:14:319  VM ROOT  - -------- : --------	---  D  08:00 - 08:80   0E  02   C9 C1
+00:05:14:692  CLOCK    - VM ROOT  : --------	---  B  08:18 - 08:00   0E  04   D2 0E FE 00
+00:05:14:871  VM ROOT  - VEND     : --------	---  B  08:00 - 08:30   0E  12   17 99 00 00 01 F4 00 00 01 F4 00 00 01 F4 00 00 01 F4
+00:05:14:886  VEND     - VM ROOT  : --------	---  B  08:30 - 08:00   0E  06   83 99 49 17 7F 00
+00:05:14:920  VM ROOT  - VEND     : --------	---  B  08:00 - 08:30   0E  04   05 99 00 83
+00:05:15:271  VM ROOT  - VEND     : --------	---  B  08:00 - 08:30   0E  0B   32 8B 0D 00 00 00 A5 3C 84 39 62
+00:05:15:282  VEND     - VM ROOT  : --------	---  B  08:30 - 08:00   0E  06   83 8B 49 32 7F 00
+00:05:15:291  CLOCK    - VM ROOT  : --------	---  B  08:18 - 08:00   0E  04   D2 0E FE 00
+00:05:15:320  VM ROOT  - VEND     : --------	---  B  08:00 - 08:30   0E  04   05 8B 00 83
+00:05:15:479  VEND     - VM ROOT  : --------	---  B  08:30 - 08:00   0E  0B   B2 61 0D 00 00 00 5A 84 21 01 00
+00:05:15:521  VM ROOT  - VEND     : --------	---  B  08:00 - 08:30   0E  04   05 61 00 B2
+00:05:15:892  CLOCK    - VM ROOT  : --------	---  B  08:18 - 08:00   0E  04   D2 0E FE 00
+00:05:15:923  VM ROOT  - VEND     : --------	---  B  08:00 - 08:30   0E  09   03 13 00 00 00 00 04 00 00
+00:05:15:932  VEND     - VM ROOT  : --------	---  B  08:30 - 08:00   0E  06   83 13 49 03 7F 00
+00:05:15:938  FujiDnKB - VM ROOT  : Key unk 	---  B  09:31 - 08:00   0E  06   81 00 00 00 00 00
+00:05:15:970  VM ROOT  - VEND     : --------	---  B  08:00 - 08:30   0E  04   05 13 00 83
+00:05:16:018  FujiDnKB - VM ROOT  : Test    	---  B  09:31 - 08:00   0E  06   81 80 00 00 00 00
+A0:31,0015
+00:05:16:071  VM ROOT  - -------- : --------	---  B  08:00 - 08:80   0E  11   C0 C0 92 F9 FF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:16:090  VM ROOT  - -------- : --------	---  D  08:00 - 08:80   0E  11   CB 55 55 55 55 55 55 55 05 00 00 00 00 00 00 00 00
+00:05:16:110  VM ROOT  - -------- : --------	---  D  08:00 - 08:80   0E  09   58 FF FF FF FF FF FF FF FF
+00:05:16:119  VM ROOT  - HEAD     : --------	---  B  08:00 - 09:01   0E  02   E3 FF
+00:05:16:130  VM ROOT  - -------- : --------	---  B  08:00 - 08:81   0E  11   C0 C0 B0 F9 FF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:16:149  VM ROOT  - FujiDnKB : --------	---  B  08:00 - 09:31   0E  07   04 00 01 00 00 00 40
+00:05:16:160  VM ROOT  - -------- : --------	---  D  08:00 - 08:80   0E  11   CB 55 55 55 55 55 55 55 05 00 00 00 00 00 00 00 00
+00:05:16:180  VM ROOT  - -------- : --------	---  B  08:00 - 08:82   0E  11   C0 C0 82 F9 FF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:16:199  VM ROOT  - HEAD     : Beep    	---  B  08:00 - 09:01   0E  03   E5 03 01
+00:05:16:210  VM ROOT  - FujiDnKB : --------	---  B  08:00 - 09:31   0E  0C   00 02 09 C0 DD CB DF DD 20 C3 BD C4
+00:05:16:229  VM ROOT  - FujiDnKB : --------	---  B  08:00 - 09:31   0E  07   00 44 04 20 20 20 20
+00:05:16:240  VM ROOT  - FujiDnKB : --------	---  B  08:00 - 09:31   0E  09   02 00 00 00 00 00 00 04 00
+00:05:16:250  VM ROOT  - -------- : --------	---  B  08:00 - 08:80   0E  11   C0 F9 FF C6 FF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:16:270  VM ROOT  - FujiDnKB : --------	---  B  08:00 - 09:31   0E  09   00 51 06 31 20 20 20 39 39
+00:05:16:280  VM ROOT  - -------- : --------	---  B  08:00 - 08:81   0E  11   C0 A4 FF C6 FF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:16:300  VM ROOT  - -------- : --------	---  D  08:00 - 08:80   0E  11   CB 55 55 55 55 55 55 55 05 00 00 00 00 00 00 00 00
+00:05:16:314  FujiDnKB - VM ROOT  : Key unk 	---  B  09:31 - 08:00   0E  06   81 00 00 00 00 00
+00:05:16:320  VM ROOT  - -------- : --------	---  D  08:00 - 08:80   0E  09   50 AA AA AA AA AA AA AA AF
+00:05:16:340  VM ROOT  - -------- : --------	---  D  08:00 - 08:80   0E  09   58 FD FF FF FD FF 55 55 5F
+00:05:16:349  VM ROOT  - HEAD     : --------	---  B  08:00 - 09:01   0E  02   E1 F8
+00:05:16:360  VM ROOT  - -------- : --------	---  B  08:00 - 08:82   0E  11   C0 B0 FF C6 FF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:16:380  VM ROOT  - -------- : --------	---  B  08:00 - 08:83   0E  11   C0 99 FF C6 FF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:16:400  VM ROOT  - -------- : --------	---  B  08:00 - 08:84   0E  11   C0 92 FF C6 FF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:16:420  VM ROOT  - -------- : --------	---  B  08:00 - 08:85   0E  11   C0 82 FF C6 FF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:16:440  VM ROOT  - -------- : --------	---  B  08:00 - 08:86   0E  11   C0 D8 FF C6 FF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:16:460  VM ROOT  - -------- : --------	---  B  08:00 - 08:87   0E  11   C0 80 FF C6 FF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:16:480  VM ROOT  - -------- : --------	---  B  08:00 - 08:88   0E  11   C0 90 FF C6 FF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:16:492  CLOCK    - VM ROOT  : --------	---  B  08:18 - 08:00   0E  04   D2 0E FE 00
+00:05:16:500  VM ROOT  - -------- : --------	---  B  08:00 - 08:89   0E  11   C0 C0 F9 C6 FF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:16:520  VM ROOT  - -------- : --------	---  B  08:00 - 08:8A   0E  11   C0 F9 F9 C6 FF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:16:540  VM ROOT  - -------- : --------	---  B  08:00 - 08:8B   0E  11   C0 A4 F9 C6 FF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:16:559  VM ROOT  - VEND NEW : --------	---  B  08:00 - 0E:C0   0E  02   38 30
+00:05:16:570  VM ROOT  - -------- : --------	---  B  08:00 - 08:8C   0E  11   C0 B0 F9 C6 FF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:16:590  VM ROOT  - -------- : --------	---  B  08:00 - 08:8D   0E  11   C0 99 F9 C6 FF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:16:610  VM ROOT  - -------- : --------	---  B  08:00 - 08:8E   0E  11   C0 92 F9 C6 FF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:16:630  VM ROOT  - VEND     : --------	---  B  08:00 - 08:30   0E  0B   32 8C 0E 00 00 00 A5 3C 88 39 5E
+00:05:16:640  VM ROOT  - -------- : --------	---  B  08:00 - 08:8F   0E  11   C0 82 F9 C6 FF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:16:650  VEND     - VM ROOT  : --------	---  B  08:30 - 08:00   0E  06   83 8C 49 32 7F 00
+00:05:16:660  VM ROOT  - -------- : --------	---  B  08:00 - 08:90   0E  11   C0 D8 F9 C6 FF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:16:690  VM ROOT  - VEND     : --------	---  B  08:00 - 08:30   0E  04   05 8C 00 83
+00:05:16:700  VM ROOT  - -------- : --------	---  B  08:00 - 08:91   0E  11   C0 80 F9 C6 FF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:16:720  VM ROOT  - FujiDnKB : --------	---  B  08:00 - 09:31   0E  09   02 00 00 00 00 00 00 04 00
+00:05:16:730  VM ROOT  - -------- : --------	---  B  08:00 - 08:92   0E  11   C0 90 F9 C6 FF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:16:750  VM ROOT  - -------- : --------	---  B  08:00 - 08:93   0E  11   C0 C0 A4 C6 FF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:16:770  VM ROOT  - -------- : --------	---  B  08:00 - 08:94   0E  11   C0 F9 A4 C6 FF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:16:790  VM ROOT  - FujiDnKB : Row 1   	---  B  08:00 - 09:31   0E  13   00 01 16 20 C0 DD CB DF DD 20 C3 BD C4 20 20 20 20 20 20
+A1:01,0000
+00:05:16:810  VM ROOT  - -------- : --------	---  B  08:00 - 08:95   0E  11   C0 F9 A4 C6 FF FF FF FF FF 7F FF FF FF FF FF FF FF
+00:05:16:830  VM ROOT  - -------- : --------	---  B  08:00 - 08:96   0E  11   C0 A4 A4 C6 FF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:16:839  VEND     - VM ROOT  : --------	---  B  08:30 - 08:00   0E  0B   B2 62 0E 00 00 00 5A 88 C9 01 54
+00:05:16:850  VM ROOT  - -------- : --------	---  B  08:00 - 08:97   0E  11   C0 A4 A4 C6 FF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:16:880  VM ROOT  - VEND     : --------	---  B  08:00 - 08:30   0E  04   05 62 00 B2
+00:05:16:890  VM ROOT  - -------- : --------	---  B  08:00 - 08:98   0E  11   C0 B0 A4 C6 FF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:16:910  VM ROOT  - FujiDnKB : Row 3   	---  B  08:00 - 09:31   0E  13   00 33 16 BA B3 D3 B8 20 BA D7 D1 20 20 20 20 20 20 20 20
+A1:03,0000
+00:05:16:930  VM ROOT  - -------- : --------	---  B  08:00 - 08:99   0E  11   C0 B0 A4 C6 FF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:16:950  VM ROOT  - -------- : --------	---  B  08:00 - 08:9A   0E  11   C0 99 A4 C6 FF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:16:970  VM ROOT  - -------- : --------	---  B  08:00 - 08:9B   0E  11   C0 99 A4 C6 FF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:16:989  VM ROOT  - HEAD     : --------	---  B  08:00 - 09:01   0E  02   E3 FE
+00:05:17:000  VM ROOT  - FujiDnKB : Row 4   	---  B  08:00 - 09:31   0E  13   00 49 16 20 20 31 20 20 20 39 39 20 20 20 20 20 20 20 20
+A1:04,0000
+00:05:17:020  VM ROOT  - -------- : --------	---  B  08:00 - 08:9C   0E  11   C0 92 A4 C6 FF FF FF FF FF EF FF FF FF FF FF FF FF
+00:05:17:040  VM ROOT  - -------- : --------	---  B  08:00 - 08:9D   0E  11   C0 92 A4 C6 FF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:17:059  VM ROOT  - -------- : --------	---  D  08:00 - 08:80   0E  02   C9 C1
+00:05:17:088  VM ROOT  - FujiDnKB : --------	---  B  08:00 - 09:31   0E  07   04 00 01 00 00 00 40
+00:05:17:093  CLOCK    - VM ROOT  : --------	---  B  08:18 - 08:00   0E  04   D2 0E FE 00
+00:05:17:692  CLOCK    - VM ROOT  : --------	---  B  08:18 - 08:00   0E  04   D2 0E FE 00
+00:05:17:788  VM ROOT  - HEAD     : --------	---  B  08:00 - 09:01   0E  02   E1 FC
+00:05:17:921  VM ROOT  - VEND     : --------	---  B  08:00 - 08:30   0E  0B   32 8D 0F 00 00 00 A5 3C 8A 39 5C
+00:05:17:932  VEND     - VM ROOT  : --------	---  B  08:30 - 08:00   0E  06   83 8D 49 32 7F 00
+00:05:17:970  VM ROOT  - VEND     : --------	---  B  08:00 - 08:30   0E  04   05 8D 00 83
+00:05:18:130  VEND     - VM ROOT  : --------	---  B  08:30 - 08:00   0E  0B   B2 63 0F 00 00 00 5A 8A 00 00 1C
+00:05:18:170  VM ROOT  - VEND     : --------	---  B  08:00 - 08:30   0E  04   05 63 00 B2
+00:05:18:180  VM ROOT  - -------- : --------	---  B  08:00 - 08:80   0E  11   C0 F9 FF C6 FF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:18:200  VM ROOT  - VEND     : --------	---  B  08:00 - 08:30   0E  0B   32 8E 10 00 00 00 A5 C3 00 00 98
+00:05:18:210  VM ROOT  - -------- : --------	---  B  08:00 - 08:81   0E  11   C0 A4 FF C6 FF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:18:219  VEND     - VM ROOT  : --------	---  B  08:30 - 08:00   0E  06   83 8E 49 32 7F 00
+00:05:18:230  VM ROOT  - -------- : --------	---  B  08:00 - 08:82   0E  11   C0 B0 FF C6 FF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:18:260  VM ROOT  - VEND     : --------	---  B  08:00 - 08:30   0E  04   05 8E 00 83
+00:05:18:270  VM ROOT  - -------- : --------	---  B  08:00 - 08:83   0E  11   C0 99 FF C6 FF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:18:290  VM ROOT  - -------- : --------	---  B  08:00 - 08:84   0E  11   C0 92 FF C6 FF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:18:300  CLOCK    - VM ROOT  : --------	---  B  08:18 - 08:00   0E  04   D2 0E FE 00
+00:05:18:310  VM ROOT  - -------- : --------	---  B  08:00 - 08:85   0E  11   C0 82 FF C6 FF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:18:330  VM ROOT  - -------- : --------	---  B  08:00 - 08:86   0E  11   C0 D8 FF C6 FF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:18:350  VM ROOT  - -------- : --------	---  B  08:00 - 08:87   0E  11   C0 80 FF C6 FF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:18:370  VM ROOT  - -------- : --------	---  B  08:00 - 08:88   0E  11   C0 90 FF C6 FF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:18:390  VM ROOT  - -------- : --------	---  B  08:00 - 08:89   0E  11   C0 C0 F9 C6 FF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:18:408  VEND     - VM ROOT  : --------	---  B  08:30 - 08:00   0E  0B   B2 64 10 00 00 00 5A 83 00 FF 24
+00:05:18:415  VM ROOT  - -------- : --------	---  B  08:00 - 08:8A   0E  11   C0 F9 F9 C6 FF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:18:440  VM ROOT  - VEND     : --------	---  B  08:00 - 08:30   0E  04   05 64 00 B2
+00:05:18:450  VM ROOT  - -------- : --------	---  B  08:00 - 08:8B   0E  11   C0 A4 F9 C6 FF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:18:470  VM ROOT  - -------- : --------	---  B  08:00 - 08:8C   0E  11   C0 B0 F9 C6 FF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:18:490  VM ROOT  - -------- : --------	---  B  08:00 - 08:8D   0E  11   C0 99 F9 C6 FF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:18:510  VM ROOT  - -------- : --------	---  B  08:00 - 08:8E   0E  11   C0 92 F9 C6 FF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:18:530  VM ROOT  - -------- : --------	---  B  08:00 - 08:8F   0E  11   C0 82 F9 C6 FF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:18:550  VM ROOT  - -------- : --------	---  B  08:00 - 08:90   0E  11   C0 D8 F9 C6 FF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:18:570  VM ROOT  - -------- : --------	---  B  08:00 - 08:91   0E  11   C0 80 F9 C6 FF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:18:590  VM ROOT  - -------- : --------	---  B  08:00 - 08:92   0E  11   C0 90 F9 C6 FF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:18:610  VM ROOT  - -------- : --------	---  B  08:00 - 08:93   0E  11   C0 C0 A4 C6 FF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:18:630  VM ROOT  - -------- : --------	---  B  08:00 - 08:94   0E  11   C0 F9 A4 C6 FF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:18:650  VM ROOT  - -------- : --------	---  B  08:00 - 08:95   0E  11   C0 F9 A4 C6 FF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:18:670  VM ROOT  - -------- : --------	---  B  08:00 - 08:96   0E  11   C0 A4 A4 C6 FF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:18:690  VM ROOT  - -------- : --------	---  B  08:00 - 08:97   0E  11   C0 A4 A4 C6 FF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:18:710  VM ROOT  - -------- : --------	---  B  08:00 - 08:98   0E  11   C0 B0 A4 C6 FF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:18:730  VM ROOT  - -------- : --------	---  B  08:00 - 08:99   0E  11   C0 B0 A4 C6 FF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:18:750  VM ROOT  - -------- : --------	---  B  08:00 - 08:9A   0E  11   C0 99 A4 C6 FF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:18:770  VM ROOT  - -------- : --------	---  B  08:00 - 08:9B   0E  11   C0 99 A4 C6 FF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:18:790  VM ROOT  - -------- : --------	---  B  08:00 - 08:9C   0E  11   C0 92 A4 C6 FF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:18:810  VM ROOT  - -------- : --------	---  B  08:00 - 08:9D   0E  11   C0 92 A4 C6 FF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:18:829  VM ROOT  - -------- : --------	---  D  08:00 - 08:80   0E  02   C9 C1
+00:05:18:892  CLOCK    - VM ROOT  : --------	---  B  08:18 - 08:00   0E  04   D2 0E FE 00
+00:05:19:492  CLOCK    - VM ROOT  : --------	---  B  08:18 - 08:00   0E  04   D2 0E FE 00
+00:05:19:648  VEND     - VM ROOT  : --------	---  B  08:30 - 08:00   0E  11   80 34 1F 1B 00 1E 1B 00 1C 1A 00 00 00 00 00 00 43
+00:05:19:690  VM ROOT  - VEND     : --------	---  B  08:00 - 08:30   0E  04   05 34 00 80
+00:05:19:699  VEND     - VM ROOT  : --------	---  B  08:30 - 08:00   0E  12   93 34 00 45 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+00:05:19:740  VM ROOT  - VEND     : --------	---  B  08:00 - 08:30   0E  04   05 34 00 93
+00:05:19:748  VEND     - VM ROOT  : --------	---  B  08:30 - 08:00   0E  12   95 34 7F 00 6C 00 79 00 6C 00 70 00 6A 00 00 00 00 00
+00:05:19:790  VM ROOT  - VEND     : --------	---  B  08:00 - 08:30   0E  04   05 34 00 95
+00:05:19:798  VEND     - VM ROOT  : --------	---  B  08:30 - 08:00   0E  12   96 34 0C 01 16 01 00 00 00 00 00 00 00 00 01 00 01 00
+00:05:19:840  VM ROOT  - VEND     : --------	---  B  08:00 - 08:30   0E  04   05 34 00 96
+00:05:19:989  VM ROOT  - -------- : --------	---  D  08:00 - 08:80   0E  11   CB 55 55 55 55 55 55 55 05 00 00 00 00 00 00 00 00
+00:05:20:092  CLOCK    - VM ROOT  : --------	---  B  08:18 - 08:00   0E  04   D2 0E FE 00
+AA:01,C600
+00:05:20:692  CLOCK    - VM ROOT  : --------	---  B  08:18 - 08:00   0E  04   D2 0E FE 00
+00:05:20:868  FujiDnKB - VM ROOT  : Key unk 	---  B  09:31 - 08:00   0E  06   81 00 00 00 00 00
+00:05:21:292  CLOCK    - VM ROOT  : --------	---  B  08:18 - 08:00   0E  04   D2 0E FE 00
+00:05:21:421  VM ROOT  - VEND     : --------	---  B  08:00 - 08:30   0E  0B   32 8F 01 00 00 00 A5 3C 86 39 60
+00:05:21:432  VEND     - VM ROOT  : --------	---  B  08:30 - 08:00   0E  06   83 8F 49 32 7F 00
+00:05:21:470  VM ROOT  - VEND     : --------	---  B  08:00 - 08:30   0E  04   05 8F 00 83
+00:05:21:629  VEND     - VM ROOT  : --------	---  B  08:30 - 08:00   0E  0B   B2 65 01 00 00 00 5A 86 00 00 20
+00:05:21:669  VM ROOT  - VEND     : --------	---  B  08:00 - 08:30   0E  04   05 65 00 B2
+00:05:21:893  CLOCK    - VM ROOT  : --------	---  B  08:18 - 08:00   0E  04   D2 0E FE 00
+00:05:22:492  CLOCK    - VM ROOT  : --------	---  B  08:18 - 08:00   0E  04   D2 0E FE 00
+00:05:22:523  VM ROOT  - VEND     : --------	---  B  08:00 - 08:30   0E  12   17 9A 00 00 01 F4 00 00 01 F4 00 00 01 F4 00 00 01 F4
+00:05:22:537  VEND     - VM ROOT  : --------	---  B  08:30 - 08:00   0E  06   83 9A 49 17 7F 00
+00:05:22:569  VM ROOT  - VEND     : --------	---  B  08:00 - 08:30   0E  04   05 9A 00 83
+00:05:22:721  VM ROOT  - VEND     : --------	---  B  08:00 - 08:30   0E  0B   32 89 02 00 00 00 A5 3C 82 39 64
+00:05:22:732  VEND     - VM ROOT  : --------	---  B  08:30 - 08:00   0E  06   83 89 49 32 7F 00
+00:05:22:770  VM ROOT  - VEND     : --------	---  B  08:00 - 08:30   0E  04   05 89 00 83
+00:05:22:789  VM ROOT  - -------- : --------	---  B  08:00 - 08:80   0E  11   C0 F9 FF C6 FF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:22:810  VM ROOT  - -------- : --------	---  B  08:00 - 08:81   0E  11   C0 A4 FF C6 FF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:22:830  VM ROOT  - -------- : --------	---  B  08:00 - 08:82   0E  11   C0 B0 FF C6 FF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:22:850  VM ROOT  - -------- : --------	---  B  08:00 - 08:83   0E  11   C0 99 FF C6 FF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:22:870  VM ROOT  - -------- : --------	---  B  08:00 - 08:84   0E  11   C0 92 FF C6 FF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:22:889  VM ROOT  - -------- : --------	---  D  08:00 - 08:80   0E  02   C9 C1
+00:05:22:929  VEND     - VM ROOT  : --------	---  B  08:30 - 08:00   0E  0B   B2 66 02 00 00 00 5A 82 00 00 24
+00:05:22:970  VM ROOT  - VEND     : --------	---  B  08:00 - 08:30   0E  04   05 66 00 B2
+00:05:23:093  CLOCK    - VM ROOT  : --------	---  B  08:18 - 08:00   0E  04   D2 0E FE 00
+00:05:23:221  VM ROOT  - -------- : --------	---  B  08:00 - 08:80   0E  11   C0 F9 FF C6 FF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:23:240  VM ROOT  - VEND     : --------	---  B  08:00 - 08:30   0E  0B   32 8A 03 00 00 00 A5 C3 00 00 98
+00:05:23:250  VM ROOT  - -------- : --------	---  B  08:00 - 08:81   0E  11   C0 A4 FF C6 FF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:23:259  VEND     - VM ROOT  : --------	---  B  08:30 - 08:00   0E  06   83 8A 49 32 7F 00
+00:05:23:270  VM ROOT  - -------- : --------	---  B  08:00 - 08:82   0E  11   C0 B0 FF C6 FF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:23:300  VM ROOT  - VEND     : --------	---  B  08:00 - 08:30   0E  04   05 8A 00 83
+00:05:23:310  VM ROOT  - -------- : --------	---  B  08:00 - 08:83   0E  11   C0 99 FF C6 FF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:23:330  VM ROOT  - -------- : --------	---  B  08:00 - 08:84   0E  11   C0 92 FF C6 FF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:23:350  VM ROOT  - -------- : --------	---  B  08:00 - 08:85   0E  11   C0 82 FF C6 FF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:23:370  VM ROOT  - -------- : --------	---  B  08:00 - 08:86   0E  11   C0 D8 FF C6 FF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:23:390  VM ROOT  - -------- : --------	---  B  08:00 - 08:87   0E  11   C0 80 FF C6 FF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:23:409  VM ROOT  - LED 01   : OS:1 P:1	---  B  08:00 - 08:80   0E  01   4D
+00:05:23:420  VM ROOT  - -------- : --------	---  B  08:00 - 08:88   0E  11   C0 90 FF C6 FF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:23:440  VM ROOT  - -------- : --------	---  B  08:00 - 08:89   0E  11   C0 C0 F9 C6 FF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:23:449  VEND     - VM ROOT  : --------	---  B  08:30 - 08:00   0E  0B   B2 67 03 00 00 00 5A 83 00 FF 24
+00:05:23:460  VM ROOT  - -------- : --------	---  B  08:00 - 08:8A   0E  11   C0 F9 F9 C6 FF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:23:490  VM ROOT  - VEND     : --------	---  B  08:00 - 08:30   0E  04   05 67 00 B2
+00:05:23:501  VM ROOT  - -------- : --------	---  B  08:00 - 08:8B   0E  11   C0 A4 F9 C6 FF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:23:519  VM ROOT  - LED 02   : OS:1 P:1	---  B  08:00 - 08:81   0E  01   4D
+00:05:23:530  VM ROOT  - -------- : --------	---  B  08:00 - 08:8C   0E  11   C0 B0 F9 C6 FF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:23:550  VM ROOT  - -------- : --------	---  B  08:00 - 08:8D   0E  11   C0 99 F9 C6 FF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:23:570  VM ROOT  - -------- : --------	---  B  08:00 - 08:8E   0E  11   C0 92 F9 C6 FF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:23:590  VM ROOT  - -------- : --------	---  B  08:00 - 08:8F   0E  11   C0 82 F9 C6 FF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:23:609  VM ROOT  - LED 03   : OS:1 P:1	---  B  08:00 - 08:82   0E  01   4D
+00:05:23:621  VM ROOT  - -------- : --------	---  B  08:00 - 08:90   0E  11   C0 D8 F9 C6 FF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:23:640  VM ROOT  - -------- : --------	---  B  08:00 - 08:91   0E  11   C0 80 F9 C6 FF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:23:660  VM ROOT  - -------- : --------	---  B  08:00 - 08:92   0E  11   C0 90 F9 C6 FF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:23:680  VM ROOT  - -------- : --------	---  B  08:00 - 08:93   0E  11   C0 C0 A4 C6 FF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:23:692  CLOCK    - VM ROOT  : --------	---  B  08:18 - 08:00   0E  04   D2 0E FE 00
+00:05:23:700  VM ROOT  - -------- : --------	---  B  08:00 - 08:94   0E  11   C0 F9 A4 C6 FF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:23:719  VM ROOT  - LED 04   : OS:0 P:1	---  B  08:00 - 08:83   0E  01   49
+00:05:23:730  VM ROOT  - -------- : --------	---  B  08:00 - 08:95   0E  11   C0 F9 A4 C6 FF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:23:750  VM ROOT  - -------- : --------	---  B  08:00 - 08:96   0E  11   C0 A4 A4 C6 FF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:23:770  VM ROOT  - -------- : --------	---  B  08:00 - 08:97   0E  11   C0 A4 A4 C6 FF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:23:790  VM ROOT  - -------- : --------	---  B  08:00 - 08:98   0E  11   C0 B0 A4 C6 FF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:23:809  VM ROOT  - LED 05   : OS:1 P:1	---  B  08:00 - 08:84   0E  01   4D
+00:05:23:820  VM ROOT  - -------- : --------	---  B  08:00 - 08:99   0E  11   C0 B0 A4 C6 FF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:23:840  VM ROOT  - -------- : --------	---  B  08:00 - 08:9A   0E  11   C0 99 A4 C6 FF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:23:861  VM ROOT  - -------- : --------	---  B  08:00 - 08:9B   0E  11   C0 99 A4 C6 FF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:23:880  VM ROOT  - -------- : --------	---  B  08:00 - 08:9C   0E  11   C0 92 A4 C6 FF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:23:900  VM ROOT  - -------- : --------	---  B  08:00 - 08:9D   0E  11   C0 92 A4 C6 FF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:23:919  VM ROOT  - LED 06   : OS:1 P:1	---  B  08:00 - 08:85   0E  01   4D
+00:05:23:929  VM ROOT  - -------- : --------	---  D  08:00 - 08:80   0E  02   C9 C1
+00:05:23:998  VM ROOT  - LED 07   : OS:1 P:1	---  B  08:00 - 08:86   0E  01   4D
+00:05:24:021  VM ROOT  - VEND     : --------	---  B  08:00 - 08:30   0E  0B   32 8B 04 00 00 00 A5 3C 81 39 65
+00:05:24:032  VEND     - VM ROOT  : --------	---  B  08:30 - 08:00   0E  06   83 8B 49 32 7F 00
+00:05:24:069  VM ROOT  - VEND     : --------	---  B  08:00 - 08:30   0E  04   05 8B 00 83
+00:05:24:099  VM ROOT  - LED 08   : OS:1 P:1	---  B  08:00 - 08:87   0E  01   4D
+00:05:24:198  VM ROOT  - LED 09   : OS:1 P:1	---  B  08:00 - 08:88   0E  01   4D
+00:05:24:229  VEND     - VM ROOT  : --------	---  B  08:30 - 08:00   0E  0B   B2 68 04 00 00 00 5A 81 00 00 25
+00:05:24:270  VM ROOT  - VEND     : --------	---  B  08:00 - 08:30   0E  04   05 68 00 B2
+00:05:24:292  CLOCK    - VM ROOT  : --------	---  B  08:18 - 08:00   0E  04   D2 0E FE 00
+00:05:24:300  VM ROOT  - LED 10   : OS:1 P:1	---  B  08:00 - 08:89   0E  01   4D
+00:05:24:398  VM ROOT  - LED 11   : OS:1 P:1	---  B  08:00 - 08:8A   0E  01   4D
+00:05:24:414  FujiDnKB - VM ROOT  : Cancel  	---  B  09:31 - 08:00   0E  06   81 00 00 80 00 00
+A0:31,000B
+00:05:24:429  VM ROOT  - HEAD     : Beep    	---  B  08:00 - 09:01   0E  03   E5 03 01
+00:05:24:461  VM ROOT  - FujiDnKB : --------	---  B  08:00 - 09:31   0E  07   04 00 00 00 00 00 40
+00:05:24:491  VEND     - VM ROOT  : --------	---  B  08:30 - 08:00   0E  04   82 36 00 00
+00:05:24:499  VM ROOT  - -------- : --------	---  D  08:00 - 08:80   0E  11   CB 55 55 55 55 55 55 55 05 00 00 00 00 00 00 00 00
+00:05:24:519  VM ROOT  - -------- : --------	---  D  08:00 - 08:80   0E  09   50 FF FF FF FF FF FF FF FF
+00:05:24:529  VM ROOT  - VEND     : --------	---  B  08:00 - 08:30   0E  04   05 36 00 82
+00:05:24:540  VM ROOT  - -------- : --------	---  D  08:00 - 08:80   0E  09   58 FF FF FF FF FF FF FF FF
+00:05:24:562  FujiDnKB - VM ROOT  : Key unk 	---  B  09:31 - 08:00   0E  06   81 00 00 00 00 00
+00:05:24:782  VM ROOT  - -------- : --------	---  B  08:00 - 08:80   0E  11   C0 C0 92 F9 FF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:24:800  VM ROOT  - FujiDnKB : --------	---  B  08:00 - 09:31   0E  0C   00 02 09 20 20 20 20 20 20 20 20 20
+00:05:24:819  VM ROOT  - FujiDnKB : --------	---  B  08:00 - 09:31   0E  09   02 00 00 00 00 00 00 00 00
+00:05:24:829  VM ROOT  - LED 12   : OS:0 P:0	--L  B  08:00 - 08:8B   0E  01   
+00:05:24:831  VM ROOT  - LED 12   : OS:1 P:1	---  B  08:00 - 08:8B   0E  01   4F
+03:0C,0001
+00:05:24:840  VM ROOT  - -------- : --------	---  B  08:00 - 08:81   0E  11   C0 C0 B0 F9 FF FF FF FF FF FF FF BF FF FF FF FF FF
+03:0C,0000
+00:05:24:859  VM ROOT  - LED 13   : OS:1 P:1	---  B  08:00 - 08:8C   0E  01   4F
+00:05:24:869  VM ROOT  - FujiDnKB : --------	---  B  08:00 - 09:31   0E  07   00 44 04 C3 DE B0 C0
+00:05:24:880  VM ROOT  - FujiDnKB : --------	---  B  08:00 - 09:31   0E  09   00 51 06 20 20 20 20 20 20
+00:05:24:890  VM ROOT  - -------- : --------	---  B  08:00 - 08:82   0E  11   C0 C0 82 F9 FF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:24:899  CLOCK    - VM ROOT  : --------	---  B  08:18 - 08:00   0E  04   D2 0E FE 00
+00:05:24:909  VM ROOT  - LED 14   : OS:1 P:1	---  B  08:00 - 08:8D   0E  01   4F
+00:05:24:930  VM ROOT  - -------- : --------	---  B  08:00 - 08:83   0E  11   C0 C0 82 F9 FF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:24:949  VM ROOT  - VEND NEW : --------	---  B  08:00 - 0E:C0   0E  02   38 10
+00:05:24:960  VM ROOT  - -------- : --------	---  B  08:00 - 08:84   0E  11   C0 C0 99 F9 FF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:24:980  VM ROOT  - -------- : --------	---  B  08:00 - 08:85   0E  11   C0 C0 B0 F9 FF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:24:999  VM ROOT  - -------- : --------	---  D  08:00 - 08:80   0E  09   58 FD FF FF FD FF 55 55 5F
+00:05:25:010  VM ROOT  - -------- : --------	---  B  08:00 - 08:86   0E  11   C0 C0 B0 F9 FF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:25:029  VM ROOT  - LED 15   : OS:1 P:1	---  B  08:00 - 08:8E   0E  01   4F
+00:05:25:040  VM ROOT  - -------- : --------	---  B  08:00 - 08:80   0E  11   C0 C0 92 F9 FF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:25:060  VM ROOT  - -------- : --------	---  D  08:00 - 08:80   0E  11   CB 15 55 55 15 55 00 00 00 00 00 00 00 00 00 00 00
+00:05:25:080  VM ROOT  - -------- : --------	---  B  08:00 - 08:81   0E  11   C0 C0 B0 F9 FF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:25:100  VM ROOT  - -------- : --------	---  B  08:00 - 08:82   0E  11   C0 C0 82 F9 FF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:25:119  VM ROOT  - LED 16   : OS:0 P:1	---  B  08:00 - 08:8F   0E  01   4B
+00:05:25:130  VM ROOT  - -------- : --------	---  B  08:00 - 08:83   0E  11   C0 BF BF BF BF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:25:150  VM ROOT  - -------- : --------	---  B  08:00 - 08:84   0E  11   C0 C0 99 F9 FF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:25:170  VM ROOT  - -------- : --------	---  B  08:00 - 08:85   0E  11   C0 C0 B0 F9 FF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:25:190  VM ROOT  - -------- : --------	---  B  08:00 - 08:86   0E  11   C0 C0 B0 F9 FF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:25:209  VM ROOT  - LED 17   : OS:1 P:1	---  B  08:00 - 08:90   0E  01   4F
+00:05:25:220  VM ROOT  - -------- : --------	---  B  08:00 - 08:87   0E  11   C0 C0 B0 F9 FF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:25:240  VM ROOT  - -------- : --------	---  B  08:00 - 08:88   0E  11   C0 C0 B0 F9 FF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:25:260  VM ROOT  - -------- : --------	---  B  08:00 - 08:89   0E  11   C0 C0 99 F9 FF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:25:280  VM ROOT  - -------- : --------	---  B  08:00 - 08:8A   0E  11   C0 C0 92 F9 FF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:25:300  VM ROOT  - FujiDnKB : --------	---  B  08:00 - 09:31   0E  09   02 00 00 00 00 00 00 00 00
+00:05:25:310  VM ROOT  - -------- : --------	---  B  08:00 - 08:8B   0E  11   C0 C0 C0 F9 FF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:25:330  VM ROOT  - VEND     : --------	---  B  08:00 - 08:30   0E  0B   32 8C 05 00 00 00 A5 3C 84 39 62
+00:05:25:339  VM ROOT  - LED 18   : OS:1 P:1	---  B  08:00 - 08:91   0E  01   4F
+00:05:25:341  VEND     - VM ROOT  : --------	---  B  08:30 - 08:00   0E  06   83 8C 49 32 7F 00
+00:05:25:350  VM ROOT  - -------- : --------	---  B  08:00 - 08:8C   0E  11   C0 C0 B0 F9 FF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:25:380  VM ROOT  - VEND     : --------	---  B  08:00 - 08:30   0E  04   05 8C 00 83
+00:05:25:390  VM ROOT  - -------- : --------	---  B  08:00 - 08:8D   0E  11   C0 C0 C0 F9 FF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:25:410  VM ROOT  - FujiDnKB : Row 1   	---  B  08:00 - 09:31   0E  13   00 01 16 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20
+00:05:25:429  VM ROOT  - LED 19   : OS:1 P:1	---  B  08:00 - 08:92   0E  01   4F
+A1:01,0000
+00:05:25:440  VM ROOT  - -------- : --------	---  B  08:00 - 08:8E   0E  11   C0 C0 99 F9 FF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:25:460  VM ROOT  - -------- : --------	---  B  08:00 - 08:8F   0E  11   C0 BF BF BF BF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:25:480  VM ROOT  - -------- : --------	---  B  08:00 - 08:90   0E  11   C0 C0 90 F9 FF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:25:492  CLOCK    - VM ROOT  : --------	---  B  08:18 - 08:00   0E  04   D2 0E FE 00
+00:05:25:500  VM ROOT  - FujiDnKB : Row 3   	---  B  08:00 - 09:31   0E  13   00 33 16 BA B3 D3 B8 20 BA D7 D1 20 20 20 C3 DE B0 C0 20
+00:05:25:520  VM ROOT  - -------- : --------	---  B  08:00 - 08:91   0E  11   C0 C0 82 F9 FF FF FF FF FF FF FF FF FF FF FF FF FF
+A1:03,0000
+00:05:25:538  VEND     - VM ROOT  : --------	---  B  08:30 - 08:00   0E  0B   B2 69 05 00 00 00 5A 84 21 01 00
+00:05:25:544  VM ROOT  - LED 20   : OS:1 P:1	---  B  08:00 - 08:93   0E  01   4F
+00:05:25:560  VM ROOT  - -------- : --------	---  B  08:00 - 08:92   0E  11   C0 C0 B0 F9 FF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:25:579  VM ROOT  - VEND     : --------	---  B  08:00 - 08:30   0E  04   05 69 00 B2
+00:05:25:590  VM ROOT  - -------- : --------	---  B  08:00 - 08:93   0E  11   C0 C0 B0 F9 FF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:25:610  VM ROOT  - FujiDnKB : Row 4   	---  B  08:00 - 09:31   0E  13   00 49 16 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20
+00:05:25:629  VM ROOT  - LED 21   : OS:0 P:1	---  B  08:00 - 08:94   0E  01   4B
+A1:04,0000
+00:05:25:640  VM ROOT  - -------- : --------	---  B  08:00 - 08:94   0E  11   C0 BF BF BF BF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:25:660  VM ROOT  - -------- : --------	---  B  08:00 - 08:95   0E  11   C0 BF BF BF BF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:25:680  VM ROOT  - -------- : --------	---  B  08:00 - 08:96   0E  11   C0 BF BF BF BF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:25:699  VM ROOT  - FujiDnKB : --------	---  B  08:00 - 09:31   0E  07   04 00 00 00 00 00 40
+00:05:25:709  VM ROOT  - LED 22   : OS:0 P:1	---  B  08:00 - 08:95   0E  01   4B
+00:05:25:720  VM ROOT  - -------- : --------	---  B  08:00 - 08:97   0E  11   C0 BF BF BF BF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:25:739  VM ROOT  - VEND     : --------	---  B  08:00 - 08:30   0E  09   03 14 00 00 00 00 04 00 00
+00:05:25:749  VEND     - VM ROOT  : --------	---  B  08:30 - 08:00   0E  06   83 14 49 03 7F 00
+00:05:25:754  VM ROOT  - -------- : --------	---  B  08:00 - 08:98   0E  11   C0 BF BF BF BF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:25:779  VM ROOT  - VEND     : --------	---  B  08:00 - 08:30   0E  04   05 14 00 83
+00:05:25:790  VM ROOT  - VEND     : --------	---  B  08:00 - 08:30   0E  0E   04 1D 19 00 32 1A 00 32 1B 00 32 1C 00 00
+00:05:25:803  VEND     - VM ROOT  : --------	---  B  08:30 - 08:00   0E  06   83 1D 49 04 7F 00
+00:05:25:807  FujiDnKB - VM ROOT  : Key unk 	---  B  09:31 - 08:00   0E  06   81 00 00 00 00 00
+00:05:25:812  VM ROOT  - -------- : --------	---  B  08:00 - 08:99   0E  11   C0 BF BF BF BF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:25:839  VM ROOT  - LED 23   : OS:0 P:1	---  B  08:00 - 08:96   0E  01   4B
+00:05:25:849  VM ROOT  - VEND     : --------	---  B  08:00 - 08:30   0E  04   05 1D 00 83
+00:05:25:860  VM ROOT  - VEND     : --------	---  B  08:00 - 08:30   0E  0E   14 4B 1D 00 00 1E 00 00 1F 00 00 20 00 00
+00:05:25:873  VEND     - VM ROOT  : --------	---  B  08:30 - 08:00   0E  06   83 4B 49 14 7F 00
+00:05:25:880  VM ROOT  - -------- : --------	---  B  08:00 - 08:9A   0E  11   C0 BF BF BF BF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:25:910  VM ROOT  - VEND     : --------	---  B  08:00 - 08:30   0E  04   05 4B 00 83
+00:05:25:920  VM ROOT  - VEND     : --------	---  B  08:00 - 08:30   0E  11   15 54 11 C8 00 12 C8 00 13 C8 00 14 00 00 15 00 00
+00:05:25:935  VEND     - VM ROOT  : --------	---  B  08:30 - 08:00   0E  06   83 54 49 15 7F 00
+00:05:25:940  VM ROOT  - -------- : --------	---  B  08:00 - 08:9B   0E  11   C0 BF BF BF BF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:25:959  VM ROOT  - LED 24   : OS:0 P:1	---  B  08:00 - 08:97   0E  01   4B
+00:05:25:970  VM ROOT  - VEND     : --------	---  B  08:00 - 08:30   0E  04   05 54 00 83
+00:05:25:979  VM ROOT  - VEND     : --------	---  B  08:00 - 08:30   0E  08   16 5D 09 00 14 0B 00 00
+00:05:25:989  VEND     - VM ROOT  : --------	---  B  08:30 - 08:00   0E  06   83 5D 49 16 7F 00
+00:05:26:019  VM ROOT  - VEND     : --------	---  B  08:00 - 08:30   0E  04   05 5D 00 83
+00:05:26:029  VM ROOT  - LED 25   : OS:0 P:1	---  B  08:00 - 08:98   0E  01   4B
+00:05:26:094  CLOCK    - VM ROOT  : --------	---  B  08:18 - 08:00   0E  04   D2 0E FE 00
+00:05:26:121  VM ROOT  - LED 26   : OS:0 P:1	---  B  08:00 - 08:99   0E  01   4B
+00:05:26:218  VM ROOT  - LED 27   : OS:0 P:1	---  B  08:00 - 08:9A   0E  01   4B
+00:05:26:261  VEND     - VM ROOT  : --------	---  B  08:30 - 08:00   0E  0D   90 10 00 00 00 0C 00 00 00 00 00 0C 14
+00:05:26:300  VM ROOT  - VEND     : --------	---  B  08:00 - 08:30   0E  04   05 10 00 90
+00:05:26:308  VEND     - VM ROOT  : --------	---  B  08:30 - 08:00   0E  12   81 36 10 00 08 FE FF FF FF FF 00 80 FF FF FF FF BF FF
+00:05:26:319  VM ROOT  - LED 28   : OS:0 P:1	---  B  08:00 - 08:9B   0E  01   4B
+00:05:26:349  VM ROOT  - VEND     : --------	---  B  08:00 - 08:30   0E  04   05 36 00 81
+00:05:26:358  VEND     - VM ROOT  : --------	---  B  08:30 - 08:00   0E  12   94 35 BF FF 6F FF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:26:400  VM ROOT  - VEND     : --------	---  B  08:00 - 08:30   0E  04   05 35 00 94
+00:05:26:418  VM ROOT  - LED 29   : OS:0 P:1	---  B  08:00 - 08:9C   0E  01   4B
+00:05:26:518  VM ROOT  - LED 30   : OS:0 P:1	---  B  08:00 - 08:9D   0E  01   4B
+00:05:26:621  VM ROOT  - VEND     : --------	---  B  08:00 - 08:30   0E  0B   32 8D 06 00 00 00 A5 3C 88 39 5E
+00:05:26:632  VEND     - VM ROOT  : --------	---  B  08:30 - 08:00   0E  06   83 8D 49 32 7F 00
+00:05:26:670  VM ROOT  - VEND     : --------	---  B  08:00 - 08:30   0E  04   05 8D 00 83
+00:05:26:693  CLOCK    - VM ROOT  : --------	---  B  08:18 - 08:00   0E  04   D2 0E FE 00
+00:05:26:829  VEND     - VM ROOT  : --------	---  B  08:30 - 08:00   0E  0B   B2 6A 06 00 00 00 5A 88 C9 01 54
+00:05:26:870  VM ROOT  - VEND     : --------	---  B  08:00 - 08:30   0E  04   05 6A 00 B2
+00:05:27:293  CLOCK    - VM ROOT  : --------	---  B  08:18 - 08:00   0E  04   D2 0E FE 00
+00:05:27:892  CLOCK    - VM ROOT  : --------	---  B  08:18 - 08:00   0E  04   D2 0E FE 00
+00:05:27:919  VM ROOT  - -------- : --------	---  B  08:00 - 08:85   0E  11   C0 C0 B0 F9 FF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:27:940  VM ROOT  - VEND     : --------	---  B  08:00 - 08:30   0E  0B   32 8E 07 00 00 00 A5 3C 8A 39 5C
+00:05:27:950  VM ROOT  - -------- : --------	---  B  08:00 - 08:86   0E  11   C0 C0 B0 F9 FF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:27:959  VEND     - VM ROOT  : --------	---  B  08:30 - 08:00   0E  06   83 8E 49 32 7F 00
+00:05:27:970  VM ROOT  - -------- : --------	---  B  08:00 - 08:87   0E  11   C0 C0 B0 F9 FF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:27:999  VM ROOT  - VEND     : --------	---  B  08:00 - 08:30   0E  04   05 8E 00 83
+00:05:28:010  VM ROOT  - -------- : --------	---  B  08:00 - 08:88   0E  11   C0 C0 B0 F9 FF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:28:030  VM ROOT  - -------- : --------	---  B  08:00 - 08:89   0E  11   C0 C0 99 F9 FF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:28:050  VM ROOT  - -------- : --------	---  B  08:00 - 08:9C   0E  11   C0 BF BF BF BF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:28:070  VM ROOT  - -------- : --------	---  B  08:00 - 08:9D   0E  11   C0 BF BF BF BF FF FF FF FF FF FF FF FF FF FF FF FF
+00:05:28:089  VM ROOT  - -------- : --------	---  D  08:00 - 08:80   0E  02   C9 C1
+00:05:28:132  HEAD     - VM ROOT  : --------	---  B  09:01 - 08:00   0E  02   D1 FC
+00:05:28:147  VEND     - VM ROOT  : --------	---  B  08:30 - 08:00   0E  0B   B2 6B 07 00 00 00 5A 8A 00 00 1C
+00:05:28:179  VM ROOT  - VEND     : --------	---  B  08:00 - 08:30   0E  04   05 6B 00 B2
+00:05:28:272  VM ROOT  - VEND     : --------	---  B  08:00 - 08:30   0E  0B   32 8F 08 00 00 00 A5 C3 00 00 98
+00:05:28:282  VEND     - VM ROOT  : --------	---  B  08:30 - 08:00   0E  06   83 8F 49 32 7F 00
+00:05:28:320  VM ROOT  - VEND     : --------	---  B  08:00 - 08:30   0E  04   05 8F 00 83
+00:05:28:480  VEND     - VM ROOT  : --------	---  B  08:30 - 08:00   0E  0B   B2 6C 08 00 00 00 5A 83 00 FF 24
+00:05:28:493  CLOCK    - VM ROOT  : --------	---  B  08:18 - 08:00   0E  04   D2 0E FE 00
+00:05:28:519  VM ROOT  - VEND     : --------	---  B  08:00 - 08:30   0E  04   05 6C 00 B2
+00:05:28:718  VM ROOT  - HEAD     : --------	---  B  08:00 - 09:01   0E  02   E6 06
+00:05:28:918  VM ROOT  - HEAD     : --------	---  B  08:00 - 09:01   0E  02   E3 FE
+00:05:29:018  VM ROOT  - HEAD     : --------	---  B  08:00 - 09:01   0E  02   E2 FF
+00:05:29:093  CLOCK    - VM ROOT  : --------	---  B  08:18 - 08:00   0E  04   D2 0E FE 00
+00:05:29:118  VM ROOT  - HEAD     : --------	---  B  08:00 - 09:01   0E  02   E1 FC
+00:05:29:218  VM ROOT  - HEAD     : $:  0000	---  B  08:00 - 09:01   0E  08   E0 FF FF FF FF FF FF FF
+00:05:29:229  VM ROOT  - CLOCK    : --------	---  B  08:00 - 08:18   0E  03   B1 FD FF
+00:05:29:239  VM ROOT  - CLOCK    : --------	---  B  08:00 - 08:18   0E  05   B0 FE FF FF FF
+00:05:29:243  CLOCK    - VM ROOT  : --------	---  B  08:18 - 08:00   0E  03   D3 FD FF
