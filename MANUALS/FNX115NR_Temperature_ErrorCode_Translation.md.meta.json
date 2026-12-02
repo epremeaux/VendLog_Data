@@ -1,0 +1,25 @@
+{
+  "tags": [
+    "manuals",
+    "translation",
+    "english",
+    "temperature",
+    "error-codes",
+    "remote-control"
+  ],
+  "machine": "FNX115NR",
+  "maker": "TPK Vending Corporation",
+  "datetime": "2026-12-03T04:32:53+09:00",
+  "description": "English translation of FNX115NR manual focusing on two key functions: (1) How to read interior temperature from hand-held controller, and (2) How to read error codes from hand-held controller. Includes step-by-step procedures, data ranges, and reference tables.",
+  "source": "FNX115NR-FNX118NR-FNX121NR.pdf",
+  "translated_from": "Japanese",
+  "translated_to": "English",
+  "content_type": "markdown",
+  "sections_covered": [
+    "Temperature Reading (Mode 7, Item 04)",
+    "Error Code Reading (Inspection/Clear Key)",
+    "Machine Specifications",
+    "Operation Procedures"
+  ],
+  "created": "2026-12-03T04:32:53+09:00"
+}
