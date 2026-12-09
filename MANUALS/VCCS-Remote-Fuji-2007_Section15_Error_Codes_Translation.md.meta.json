@@ -1,0 +1,22 @@
+{
+  "tags": [
+    "manuals",
+    "translation",
+    "english",
+    "vccs",
+    "fuji-electric",
+    "fault-codes",
+    "troubleshooting",
+    "section-15"
+  ],
+  "machine": "Fuji Electric VCCS vending machines",
+  "maker": "Fuji Electric",
+  "datetime": "2007",
+  "description": "English translation of Section 15 fault-code tables, including common codes and manufacturer-specific codes, from the 2007 Fuji VCCS remote-control manual.",
+  "source": "VCCS-Remote-Fuji-2007.pdf",
+  "translated_from": "Japanese",
+  "translated_to": "English",
+  "content_type": "markdown",
+  "source_pages": "15-1 through 15-6",
+  "uploaded": "2026-12-06"
+}

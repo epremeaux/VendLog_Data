@@ -1,0 +1,21 @@
+{
+  "tags": [
+    "manuals",
+    "translation",
+    "english",
+    "fuji-electric",
+    "remote-control",
+    "table-of-contents",
+    "summary",
+    "cover-image"
+  ],
+  "machine": "Fuji Electric JVMA vending machines",
+  "maker": "Fuji Electric Retail Systems Co., Ltd.",
+  "datetime": "",
+  "description": "English translation of the contents and concise summary of the Fuji Electric JVMA vending-machine remote-control operating manual, with the original cover page embedded.",
+  "source": "富士電機製.pdf",
+  "translated_from": "Japanese",
+  "translated_to": "English",
+  "content_type": "markdown",
+  "uploaded": "2026-12-06"
+}

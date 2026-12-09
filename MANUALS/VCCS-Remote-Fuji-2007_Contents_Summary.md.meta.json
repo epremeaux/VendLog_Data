@@ -1,0 +1,21 @@
+{
+  "tags": [
+    "manuals",
+    "translation",
+    "english",
+    "fuji-electric",
+    "vccs",
+    "remote-control",
+    "table-of-contents",
+    "summary"
+  ],
+  "machine": "Fuji Electric VCCS vending machines",
+  "maker": "Fuji Electric",
+  "datetime": "2007",
+  "description": "English translation of the table of contents and concise summary of the 2007 Fuji Electric VCCS remote-control manual for Coca-Cola vending machines.",
+  "source": "VCCS-Remote-Fuji-2007.pdf",
+  "translated_from": "Japanese",
+  "translated_to": "English",
+  "content_type": "markdown",
+  "uploaded": "2026-12-06"
+}

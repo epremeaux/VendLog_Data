@@ -1,0 +1,23 @@
+{
+  "tags": [
+    "manuals",
+    "translation",
+    "english",
+    "fuji-electric",
+    "jvma",
+    "remote-control",
+    "fault-codes",
+    "troubleshooting",
+    "section-5"
+  ],
+  "machine": "Fuji Electric JVMA vending machines",
+  "maker": "Fuji Electric Retail Systems Co., Ltd.",
+  "datetime": "",
+  "description": "English translation of Section 5.1 fault-code table from the Fuji Electric JVMA remote-control manual, with seven-segment display codes transcribed as decimal numerals.",
+  "source": "富士電機製.pdf",
+  "translated_from": "Japanese",
+  "translated_to": "English",
+  "content_type": "markdown",
+  "source_pages": "5-1 through 5-4; PDF pages 49-52",
+  "uploaded": "2026-12-07"
+}

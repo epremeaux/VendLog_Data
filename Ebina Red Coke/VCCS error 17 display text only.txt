@@ -1,0 +1,26 @@
+error...
+[DECODED Row 1:  ｾｰﾌﾃｨｽｲｯﾁ ｲｼﾞｮｳ]
+[DECODED Row 3:                 ]
+[DECODED Row 4:   E     ｺｰﾄﾞ  17]
+clear...
+[DECODED Row 1:                 ]
+[DECODED Row 3: ｺｳﾓｸ ｺﾗﾑ   ﾃﾞｰﾀ ]
+[DECODED Row 4:                 ]
+
+error...
+[DECODED Row 1:  ｾｰﾌﾃｨｽｲｯﾁ ｲｼﾞｮｳ]
+[DECODED Row 3:                 ]
+[DECODED Row 4:   E     ｺｰﾄﾞ  17]
+clear...
+[DECODED Row 1:                 ]
+[DECODED Row 3: ｺｳﾓｸ ｺﾗﾑ   ﾃﾞｰﾀ ]
+[DECODED Row 4:                 ]
+
+error...
+[DECODED Row 1:  ｾｰﾌﾃｨｽｲｯﾁ ｲｼﾞｮｳ]
+[DECODED Row 3:                 ]
+[DECODED Row 4:   E     ｺｰﾄﾞ  17]
+clear...
+[DECODED Row 1:                 ]
+[DECODED Row 3: ｺｳﾓｸ ｺﾗﾑ   ﾃﾞｰﾀ ]
+[DECODED Row 4:                 ]
