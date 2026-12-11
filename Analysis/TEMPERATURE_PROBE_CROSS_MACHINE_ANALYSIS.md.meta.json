@@ -1,0 +1,11 @@
+{
+  "tags": [
+    "temperature",
+    "cross-machine-analysis"
+  ],
+  "machine": "Analysis",
+  "maker": "Analysis",
+  "datetime": "",
+  "description": "Cross-checks the prior temperature-probe analysis against long-duration logs for Cheerio Sanden and three Ebina machines; detailed temperature frames were found only in Ebina Red Coke.",
+  "uploaded": "2026-12-11T20:50:00+00:00"
+}
